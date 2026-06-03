@@ -6,6 +6,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.textfield.TextInputEditText
+import com.smk.makankuy.onwner.OwnerDashboardActivity
 
 class LoginActivity : AppCompatActivity() {
 
@@ -35,6 +36,10 @@ class LoginActivity : AppCompatActivity() {
                 startActivity(intent)
                 finish() // Tutup LoginActivity
             }
+
+            // Setelah login sukses, pilih mau ke Home atau Owner
+            val intent = Intent(this, OwnerDashboardActivity::class.java)
+            startActivity(intent)
         }
     }
 }

@@ -23,6 +23,18 @@
         <activity
             android:name=".HomeActivity"
             android:exported="false" />
+        <activity
+            android:name=".onwner.OwnerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".onwner.OwnerMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".onwner.OwnerOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OwnerProfileActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

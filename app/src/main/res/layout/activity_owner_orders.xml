@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F4F2">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#E65100"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MakanKuy Merchant"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kelola Pesanan"
+            android:textSize="14sp"
+            android:textColor="#FFE0B2"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pantau dan proses pesanan pelanggan Anda secara real-time."
+            android:textSize="12sp"
+            android:textColor="#FFE0B2"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- Tab Status -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tabPending"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Pending (3)"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@drawable/tab_selected" />
+
+        <TextView
+            android:id="@+id/tabProses"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Proses (8)"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#8D6E63"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@drawable/tab_unselected" />
+
+        <TextView
+            android:id="@+id/tabSelesai"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Selesai"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#8D6E63"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@drawable/tab_unselected" />
+
+    </LinearLayout>
+
+    <!-- RecyclerView untuk List Pesanan -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvOrdersList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+    <!-- Bottom Navigation Owner -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavOwner"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:background="#FFFFFF"
+        app:menu="@menu/bottom_nav_owner_menu"
+        app:itemIconTint="#8D6E63"
+        app:itemTextColor="#8D6E63"
+        app:labelVisibilityMode="labeled" />
+
+</LinearLayout>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F4F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#E65100"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MakanKuy Merchant"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kelola Menu"
+            android:textSize="16sp"
+            android:textColor="#FFE0B2"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- Category Chips -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSemua"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:text="Semua"
+                android:textColor="#FFFFFF"
+                app:chipBackgroundColor="#E65100" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipFood"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:text="Food"
+                app:chipBackgroundColor="#F0F0F0"
+                android:textColor="#8D6E63" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipDrink"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:text="Drink"
+                app:chipBackgroundColor="#F0F0F0"
+                android:textColor="#8D6E63" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSnack"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Snack"
+                app:chipBackgroundColor="#F0F0F0"
+                android:textColor="#8D6E63" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Tombol Tambah Menu Baru -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTambahMenu"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="16dp"
+        android:text="+ Tambah Menu Baru"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#E65100"
+        app:cornerRadius="28dp"
+        app:icon="@drawable/ic_add"
+        app:iconTint="#FFFFFF" />
+
+    <!-- RecyclerView untuk List Menu -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMenuList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+    <!-- Bottom Navigation Owner -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavOwner"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:background="#FFFFFF"
+        app:menu="@menu/bottom_nav_owner_menu"
+        app:itemIconTint="#8D6E63"
+        app:itemTextColor="#8D6E63"
+        app:labelVisibilityMode="labeled" />
+
+</LinearLayout>
